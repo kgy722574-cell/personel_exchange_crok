@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>행정정보통합관리법</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>행정정보통합관리법</h1>
+            <p>제1조 ~ 제15조 (2026. 7. 1. 시행)</p>
+        </div>
+    </header>
+
+    <main>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="본문에서 검색할 키워드를 입력하세요..." autocomplete="off">
+            <button id="searchBtn">검색</button>
+            <button id="clearBtn">초기화</button>
+        </div>
+
+        <div class="results-info">
+            <span id="resultCount">총 15개 조항</span>
+        </div>
+
+        <div class="cards-container" id="cardsContainer"></div>
+    </main>
+
+    <!-- 상세 모달 -->
+    <div id="detailModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-header">
+                <h2 id="modalTitle"></h2>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+            <div class="modal-footer">
+                <button id="closeModalBtn">닫기</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
